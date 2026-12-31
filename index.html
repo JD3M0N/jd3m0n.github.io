@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Josué Naranjo · Ingeniero de Software</title>
+<meta name="description" content="Portfolio de Josué Naranjo, ingeniero de software en Madrid: aplicaciones con LLM, sistemas distribuidos y desarrollo full stack.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Josué Naranjo · Ingeniero de Software">
+<meta property="og:description" content="Aplicaciones con LLM, sistemas distribuidos y desarrollo full stack. De La Habana a Madrid, en pixel art.">
+<meta name="theme-color" content="#74d3d2">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Jersey+10&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#proyectos" data-en="Skip to projects">Saltar a los proyectos</a>
+
+<header class="hero">
+  <canvas id="habana" role="img" aria-label="El Malecón de La Habana en pixel art, con el faro del Morro al fondo y un personaje paseando" data-en-label="Havana's Malecón in pixel art, with the Morro lighthouse in the distance and a character strolling"></canvas>
+  <nav aria-label="Principal">
+    <a href="#proyectos" data-en="Projects">Proyectos</a>
+    <a href="#trabajo" data-en="Work">Trabajo</a>
+    <a href="#stack">Stack</a>
+    <button id="lang" type="button" aria-label="Switch to English">EN</button>
+  </nav>
+  <div class="intro">
+    <h1>Josué Naranjo</h1>
+    <p class="role" data-en="Software Engineer | Artificial Intelligence and Full-Stack Development">Ingeniero de Software | Inteligencia Artificial y Desarrollo Full Stack</p>
+    <p data-en="Computer Science graduate from the University of Havana, now in Madrid. I like building practical software around language, search and data.">Graduado en Ciencia de la Computación por la Universidad de La Habana, ahora en Madrid. Me gusta construir software práctico en torno al lenguaje, la búsqueda y los datos.</p>
+    <p class="links">
+      <a class="btn main" href="https://www.linkedin.com/in/josue-rolando-naranjo-sieiro/">LinkedIn</a>
+      <a class="btn" href="https://github.com/JD3M0N">GitHub</a>
+    </p>
+  </div>
+  <div class="walk" role="group" aria-label="Mover al personaje" data-en-label="Move the character">
+    <button type="button" id="left" aria-label="Caminar a la izquierda" data-en-label="Walk left">◄</button>
+    <button type="button" id="right" aria-label="Caminar a la derecha" data-en-label="Walk right">►</button>
+  </div>
+</header>
+
+<main>
+<section id="proyectos" class="sea">
+  <h2 data-en="Projects">Proyectos</h2>
+
+  <article class="feature">
+    <div class="party">
+      <img src="img/paladin.png" width="96" height="128" alt="Paladina de Oathforge" data-en-alt="Oathforge paladin">
+      <img src="img/bard.png" width="96" height="128" alt="Bardo de Oathforge" data-en-alt="Oathforge bard">
+      <img src="img/druid.png" width="96" height="128" alt="Druida de Oathforge" data-en-alt="Oathforge druid">
+      <img src="img/rogue.png" width="96" height="128" alt="Pícaro de Oathforge" data-en-alt="Oathforge rogue">
+    </div>
+    <div>
+      <h3>Oathforge</h3>
+      <p class="meta" data-en="Personal project, in beta since 2026">Proyecto personal, en beta desde 2026</p>
+      <p data-en="A fantasy RPG played on Telegram. You write what your hero does, the dice decide whether it works and an AI Dungeon Master tells you what happened.">Un RPG de fantasía que se juega en Telegram. Escribes lo que hace tu héroe, los dados deciden si lo consigue y un Dungeon Master con IA te cuenta lo que pasó.</p>
+      <p data-en="The AI never decides outcomes: it interprets and narrates, while a deterministic d20 engine handles rolls, gold and consequences.">La IA nunca decide los resultados: interpreta y narra, mientras un motor d20 determinista resuelve tiradas, oro y consecuencias.</p>
+      <p class="tech">Python, Gemini API, PostgreSQL, SQLAlchemy, Pydantic</p>
+      <p class="links">
+        <a class="btn main" href="https://t.me/OathForge_es" data-en="Telegram channel" data-en-href="https://t.me/OathForge">Canal de Telegram</a>
+        <a class="btn" href="https://github.com/JD3M0N/Oathforge" data-en="Code">Código</a>
+      </p>
+    </div>
+  </article>
+
+  <div class="cards">
+    <article>
+      <canvas data-cover="stage" width="120" height="68" role="img" aria-label="Un escenario de teatro con tres personajes" data-en-label="A theatre stage with three characters"></canvas>
+      <h3>BiPlan-Forge</h3>
+      <p class="meta" data-en="Bachelor's thesis, 2026">Tesis de licenciatura, 2026</p>
+      <p data-en="LLM agents plan a world, its characters and an event graph that repairs itself. Then the characters act out each scene with their own memory, and a narrator turns it into a story.">Agentes LLM planifican un mundo, sus personajes y un grafo de eventos que se repara solo. Después los personajes actúan cada escena con memoria propia y un narrador lo convierte en historia.</p>
+      <p class="tech">Python, Gemini API, Pydantic, FastAPI, Pytest</p>
+      <a class="btn" href="https://github.com/JD3M0N/BiPlan-Forge-Bidirectional-Narrative-Generation-through-Top-Down-Planning-and-Bottom-Up-Emergence" data-en="Code">Código</a>
+    </article>
+    <article>
+      <canvas data-cover="flock" width="120" height="68" role="img" aria-label="Una bandada de pájaros formando un anillo" data-en-label="A flock of birds forming a ring"></canvas>
+      <h3>Flock</h3>
+      <p class="meta" data-en="Distributed Systems course, 2026">Asignatura de Sistemas Distribuidos, 2026</p>
+      <p data-en="Peer-to-peer messaging with no central server. A Chord ring organises and repairs itself, and clients talk directly with end-to-end encryption, queueing messages for anyone offline.">Mensajería entre pares sin servidor central. Un anillo Chord se organiza y se repara solo, y los clientes hablan directamente con cifrado de extremo a extremo y colas offline.</p>
+      <p class="tech">Python, Flask, Socket.IO, SQLite, Docker</p>
+      <a class="btn" href="https://github.com/JD3M0N/Flock" data-en="Code">Código</a>
+    </article>
+    <article>
+      <canvas data-cover="city" width="120" height="68" role="img" aria-label="Un mapa de ciudad con camiones de reparto y una ruta marcada" data-en-label="A city map with delivery trucks and a marked route"></canvas>
+      <h3>UrbanMind Logistics</h3>
+      <p class="meta" data-en="AI and Simulation courses, team project, 2025">Asignaturas de IA y Simulación, en equipo, 2025</p>
+      <p data-en="Delivery-route simulation in Havana. C++ solvers search for routes, a live React map shows them, and a RAG assistant reads constraints written in plain language.">Simulación de rutas de reparto en La Habana. Solvers en C++ buscan las rutas, un mapa en React las muestra en vivo y un asistente RAG entiende restricciones escritas en lenguaje natural.</p>
+      <p class="tech">Python, C++, React, WebSockets, Deck.gl, FAISS</p>
+      <a class="btn" href="https://github.com/JD3M0N/IA-Simulation-Information_Retrieval_System-Proyect" data-en="Code">Código</a>
+    </article>
+  </div>
+
+  <h3 class="sub" data-en="More from my GitHub">Más en mi GitHub</h3>
+  <ul class="more">
+    <li><canvas data-icon="chip"></canvas><div><a href="https://github.com/abelponce03/HULK-COMPILER-2026" data-en="HULK compiler">Compilador HULK</a><p data-en="From source code to native binaries, in C99 with LLVM. Team project.">Del código fuente al binario nativo, en C99 con LLVM. En equipo.</p></div></li>
+    <li><canvas data-icon="heart"></canvas><div><a href="https://github.com/JD3M0N/ML">MediRisk Lab</a><p data-en="Seven classifiers compared on clinical data, where a missed case costs more.">Siete clasificadores sobre datos clínicos, donde un caso sin detectar cuesta más.</p></div></li>
+    <li><canvas data-icon="cards"></canvas><div><a href="https://github.com/JD3M0N/Card_Game_with_compiler">God's Snap</a><p data-en="A C# card game with its own language for writing card effects.">Juego de cartas en C# con un lenguaje propio para escribir los efectos.</p></div></li>
+    <li><canvas data-icon="exam"></canvas><div><a href="https://github.com/JD3M0N/Backend_AutomaticExamGeneration" data-en="Automatic exam generation">Generación automática de exámenes</a><p data-en=".NET 8 API and React front end with a question bank and statistics.">API en .NET 8 y frontend en React con banco de preguntas y estadísticas.</p></div></li>
+    <li><canvas data-icon="shield"></canvas><div><a href="https://github.com/JD3M0N/Antivirus-driver-for-detect-modifications" data-en="Antivirus driver">Driver antivirus</a><p data-en="A Windows kernel driver in C++ that blocks code injection.">Driver de kernel para Windows en C++ que bloquea la inyección de código.</p></div></li>
+    <li><canvas data-icon="bot"></canvas><div><a href="https://github.com/JD3M0N/telegram-bot-optatives-uh" data-en="Electives bot">Bot de optativas</a><p data-en="Telegram bot for University of Havana students to browse and pick electives.">Bot de Telegram para consultar y elegir optativas en la Universidad de La Habana.</p></div></li>
+  </ul>
+</section>
+
+<section id="trabajo" class="sand">
+  <h2 data-en="Work">Trabajo</h2>
+  <article class="job">
+    <canvas data-icon="balloons"></canvas>
+    <div>
+      <h3>Pide un Deseo</h3>
+      <p class="meta" data-en="Full Stack Developer, Feb 2026 to Oct 2026">Desarrollador Full Stack, feb. 2026 a oct. 2026</p>
+      <p data-en="I built this Havana children's entertainment company's website from scratch: React 19, strict TypeScript and Vite, prerendered so it works even without JavaScript. It ships with unit and end-to-end tests, continuous deployment and 94/100/100/100 on Lighthouse mobile.">Construí desde cero la web de esta empresa de animación infantil de La Habana: React 19, TypeScript estricto y Vite, prerenderizada para que funcione incluso sin JavaScript. Tiene tests unitarios y end-to-end, despliegue continuo y 94/100/100/100 en Lighthouse móvil.</p>
+      <p class="links">
+        <a class="btn main" href="https://pideundeseo-cuba.pages.dev" data-en="Visit the site">Ver la web</a>
+        <a class="btn" href="https://github.com/Pide-un-Deseo/website" data-en="Code">Código</a>
+      </p>
+    </div>
+  </article>
+  <article class="job">
+    <canvas data-icon="book"></canvas>
+    <div>
+      <h3>Citmatel</h3>
+      <p class="meta" data-en="Junior AI Engineer, part-time, Feb 2024 to Jan 2026">Ingeniero de IA Junior a tiempo parcial, feb. 2024 a ene. 2026</p>
+      <p data-en="Semantic search and recommendations for a digital bookstore with over 500 e-books and audiobooks, plus a RAG assistant running on in-house LLMs that gives the support team answers with their sources.">Búsqueda semántica y recomendaciones para una librería digital con más de 500 ebooks y audiolibros, y un asistente RAG con LLMs desplegados en la propia empresa que da al equipo de soporte respuestas con sus fuentes.</p>
+    </div>
+  </article>
+  <article class="job">
+    <canvas data-icon="laptop"></canvas>
+    <div>
+      <h3>Freelance</h3>
+      <p class="meta" data-en="Full Stack Developer, Jun 2020 to Jan 2024">Desarrollador Full Stack, jun. 2020 a ene. 2024</p>
+      <p data-en="Web applications for small businesses and institutions, from first requirements to deployment: React and TypeScript on the front, REST APIs in Node.js or ASP.NET Core behind.">Aplicaciones web para pequeños negocios e instituciones, desde los primeros requisitos hasta el despliegue: React y TypeScript delante, APIs REST en Node.js o ASP.NET Core detrás.</p>
+    </div>
+  </article>
+</section>
+
+<section id="stack" class="mint">
+  <h2>Stack</h2>
+  <dl>
+    <div><dt data-en="Programming">Programación</dt><dd>Python, TypeScript, JavaScript, C/C++, C#, SQL</dd></div>
+    <div><dt data-en="AI and ML">IA y ML</dt><dd>LLMs, RAG, Sentence Transformers, FAISS, Gemini API, scikit-learn, pandas, NumPy</dd></div>
+    <div><dt data-en="Web and backend">Web y backend</dt><dd>React, Vite, Node.js, FastAPI, Flask, ASP.NET Core, WebSockets</dd></div>
+    <div><dt data-en="Databases">Bases de datos</dt><dd>PostgreSQL, MySQL, SQL Server, SQLite</dd></div>
+    <div><dt data-en="DevOps and testing">DevOps y testing</dt><dd>Git, GitHub Actions, Docker, Linux, Cloudflare Pages, Pytest, Vitest, Playwright</dd></div>
+    <div><dt data-en="Languages">Idiomas</dt><dd data-en="Spanish (native), English (advanced), French (basic)">Español (nativo), inglés (avanzado), francés (básico)</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer class="dusk">
+  <div class="intro">
+    <h2 data-en="Shall we talk?">¿Hablamos?</h2>
+    <p data-en="I'm in Madrid, open to software engineering roles on-site, hybrid or remote. The best way to reach me is LinkedIn.">Estoy en Madrid y busco trabajo como ingeniero de software, presencial, híbrido o en remoto. Lo más fácil es escribirme por LinkedIn.</p>
+    <p class="links">
+      <a class="btn main" href="https://www.linkedin.com/in/josue-rolando-naranjo-sieiro/" data-en="Message me on LinkedIn">Escribirme por LinkedIn</a>
+      <a class="btn" href="https://github.com/JD3M0N">GitHub</a>
+    </p>
+  </div>
+  <canvas id="madrid" role="img" aria-label="Madrid al atardecer en pixel art, con la Puerta de Alcalá, el edificio Metrópolis y las Cuatro Torres" data-en-label="Madrid at dusk in pixel art, with the Puerta de Alcalá, the Metrópolis building and the Cuatro Torres"></canvas>
+</footer>
+<script src="art.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
